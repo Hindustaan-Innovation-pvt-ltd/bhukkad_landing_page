@@ -388,7 +388,7 @@ export default function PartnerPage() {
 
           {/* Food Decor Images (using what's available) */}
           <div className="absolute bottom-[-20%] left-[-5%] w-48 h-48 lg:w-64 lg:h-64 opacity-30 lg:opacity-100 rotate-12">
-            <Image src="/images/bowl.png" alt="Food" fill className="object-contain drop-shadow-2xl" />
+            <Image src="/Steaming Paneer Curry Animation Grid.webp" alt="Food" fill unoptimized className="object-contain drop-shadow-2xl" />
           </div>
 
           <h2 className="font-poppins font-black text-[32px] sm:text-4xl md:text-5xl text-white mb-4 relative z-10 tracking-tight max-w-2xl mx-auto leading-[1.15]">

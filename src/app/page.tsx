@@ -147,13 +147,14 @@ export default function LandingPage() {
                 />
               </div>
 
-              {/* The Bowl (bowl.png) - Positioned in between Mobile and Scooty (Shifted further right) */}
+              {/* The Bowl (Steaming Paneer Curry Animation Grid.webp) - Positioned in between Mobile and Scooty (Shifted further right) */}
               <div className="absolute z-40 top-[10%] sm:top-[8%] md:top-[6%] left-[38%] sm:left-[40%] md:left-[42%] w-[28%] sm:w-[26%] aspect-square">
                 <div className="w-full h-full relative">
                   <Image
-                    src="/images/bowl.png"
+                    src="/Steaming Paneer Curry Animation Grid.webp"
                     alt="Delicious Food Bowl"
                     fill
+                    unoptimized
                     sizes="(max-width: 1024px) 30vw, 20vw"
                     className="object-contain drop-shadow-[0_16px_25px_rgba(0,0,0,0.28)]"
                   />
@@ -199,13 +200,14 @@ export default function LandingPage() {
                 />
               </div>
 
-              {/* The Bowl (bowl.png) - Floating Close to 'tap away' Text */}
+              {/* The Bowl (Steaming Paneer Curry Animation Grid.webp) - Floating Close to 'tap away' Text */}
               <div className="absolute z-40 top-[16%] xl:top-[14%] left-[-18%] xl:left-[-20%] w-[32%] xl:w-[30%] aspect-square">
                 <div className="w-full h-full relative">
                   <Image
-                    src="/images/bowl.png"
+                    src="/Steaming Paneer Curry Animation Grid.webp"
                     alt="Delicious Food Bowl"
                     fill
+                    unoptimized
                     sizes="30vw"
                     className="object-contain drop-shadow-[0_20px_35px_rgba(0,0,0,0.25)]"
                   />
@@ -394,10 +396,16 @@ export default function LandingPage() {
           >
             {/* Content Container */}
             <div className="relative z-10 w-full flex flex-col h-full">
-              <div className="flex items-center gap-2 mb-4">
-                <div className="w-7 h-7 rounded-full border border-primary flex items-center justify-center text-primary bg-white dark:bg-slate-800">
-                  <User size={14} strokeWidth={2.5} />
-                </div>
+              <div className="flex items-center gap-2.5 mb-4">
+                <Image
+                  src="/images/Bhukkadh Foodie Mascot Sticker.png"
+                  alt="Bhukkadh"
+                  width={54}
+                  height={36}
+                  className="h-9 w-auto object-contain shrink-0"
+                  style={{ width: "auto" }}
+                  unoptimized
+                />
                 <span className="text-primary font-semibold text-[13px]">For Customers</span>
               </div>
 
@@ -409,9 +417,13 @@ export default function LandingPage() {
                 Discover top restaurants, exciting offers, and get your favorite food delivered to your doorstep.
               </p>
 
-              <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white shadow-md group-hover:bg-primary/90 transition-colors mt-auto mb-2">
+              <Link
+                href="/order"
+                aria-label="Order Food"
+                className="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white shadow-md hover:bg-primary/90 group-hover:bg-primary/90 transition-colors mt-auto mb-2 relative z-20 cursor-pointer"
+              >
                 <ArrowRight size={18} strokeWidth={2.5} className="group-hover:-rotate-45 transition-transform duration-300" />
-              </div>
+              </Link>
             </div>
 
             {/* Image */}
@@ -431,11 +443,18 @@ export default function LandingPage() {
           >
             {/* Content Container */}
             <div className="relative z-10 w-full flex flex-col h-full">
-              <div className="flex items-center gap-2 mb-4">
-                <div className="w-7 h-7 rounded-full border border-primary flex items-center justify-center text-primary bg-white dark:bg-slate-800">
-                  <Store size={14} strokeWidth={2.5} />
+              <div className="flex items-center gap-2.5 mb-3">
+                <div className="w-12 h-12 overflow-hidden flex items-center justify-center shrink-0">
+                  <Image
+                    src="/images/onstay (4) (1).png"
+                    alt="Bhukkadh Partner"
+                    width={96}
+                    height={96}
+                    className="w-full h-full object-contain scale-[1.85]"
+                    unoptimized
+                  />
                 </div>
-                <span className="text-primary font-semibold text-[13px]">For Restaurants</span>
+                <span className="text-primary font-semibold text-[13px]">For Partners</span>
               </div>
 
               <h3 className="font-poppins text-[32px] font-black text-slate-900 dark:text-white mb-3 tracking-tight leading-[1.1] max-w-[200px]">
@@ -446,9 +465,13 @@ export default function LandingPage() {
                 Expand your reach, increase orders, and grow your business with our powerful tools.
               </p>
 
-              <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white shadow-md group-hover:bg-primary/90 transition-colors mt-auto mb-2">
+              <Link
+                href="/partner"
+                aria-label="Partner with Us"
+                className="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white shadow-md hover:bg-primary/90 group-hover:bg-primary/90 transition-colors mt-auto mb-2 relative z-20 cursor-pointer"
+              >
                 <ArrowRight size={18} strokeWidth={2.5} className="group-hover:-rotate-45 transition-transform duration-300" />
-              </div>
+              </Link>
             </div>
 
             {/* Image */}
@@ -468,9 +491,16 @@ export default function LandingPage() {
           >
             {/* Content Container */}
             <div className="relative z-10 w-full flex flex-col h-full">
-              <div className="flex items-center gap-2 mb-4">
-                <div className="w-7 h-7 rounded-full border border-primary flex items-center justify-center text-primary bg-white dark:bg-slate-800">
-                  <Bike size={14} strokeWidth={2.5} />
+              <div className="flex items-center gap-2.5 mb-3">
+                <div className="w-12 h-12 overflow-hidden flex items-center justify-center shrink-0">
+                  <Image
+                    src="/images/onstay (3) (1).png"
+                    alt="Bhukkadh Master"
+                    width={96}
+                    height={96}
+                    className="w-full h-full object-contain scale-[1.85]"
+                    unoptimized
+                  />
                 </div>
                 <span className="text-primary font-semibold text-[13px]">For Masters</span>
               </div>
@@ -483,9 +513,13 @@ export default function LandingPage() {
                 Flexible hours, great earnings, and the freedom to be your own boss with Bhukkadh.
               </p>
 
-              <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white shadow-md group-hover:bg-primary/90 transition-colors mt-auto mb-2 relative z-20">
+              <Link
+                href="/rider"
+                aria-label="Ride with Us"
+                className="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white shadow-md hover:bg-primary/90 group-hover:bg-primary/90 transition-colors mt-auto mb-2 relative z-20 cursor-pointer"
+              >
                 <ArrowRight size={18} strokeWidth={2.5} className="group-hover:-rotate-45 transition-transform duration-300" />
-              </div>
+              </Link>
             </div>
 
             {/* Image */}

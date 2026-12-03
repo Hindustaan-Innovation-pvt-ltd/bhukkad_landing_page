@@ -166,10 +166,11 @@ export default function AppPhoneMockup({ className = "" }: AppPhoneMockupProps) 
               <div className="relative z-10 w-[105px] sm:w-[115px]">
                 <div className="absolute inset-0 bg-red-500/15 rounded-full blur-md -z-10 transform scale-90 translate-y-2" />
                 <Image
-                  src="/images/bowl.png"
+                  src="/Steaming Paneer Curry Animation Grid.webp"
                   alt="Delicious Bhukkadh Meal"
                   width={230}
                   height={230}
+                  unoptimized
                   className="w-full h-auto object-contain drop-shadow-[0_8px_12px_rgba(0,0,0,0.18)]"
                   priority
                 />
