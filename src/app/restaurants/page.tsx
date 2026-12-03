@@ -129,7 +129,7 @@ export default function RestaurantRegistrationPage() {
                 <TrendingUp size={22} strokeWidth={2.5} />
               </div>
               <div>
-                <h3 className="font-bold text-slate-800 dark:text-white mb-1">0% Commission for 30 Days</h3>
+                <h2 className="font-bold text-slate-800 dark:text-white mb-1">0% Commission for 30 Days</h2>
                 <p className="text-slate-500 dark:text-slate-400 text-sm">Keep everything you earn in your first month on the platform.</p>
               </div>
             </div>
@@ -138,7 +138,7 @@ export default function RestaurantRegistrationPage() {
                 <Wallet size={22} strokeWidth={2.5} />
               </div>
               <div>
-                <h3 className="font-bold text-slate-800 dark:text-white mb-1">Weekly Payouts</h3>
+                <h2 className="font-bold text-slate-800 dark:text-white mb-1">Weekly Payouts</h2>
                 <p className="text-slate-500 dark:text-slate-400 text-sm">Get paid on time, every week. Reliable cash flow for your business.</p>
               </div>
             </div>
@@ -147,7 +147,7 @@ export default function RestaurantRegistrationPage() {
                 <Megaphone size={22} strokeWidth={2.5} />
               </div>
               <div>
-                <h3 className="font-bold text-slate-800 dark:text-white mb-1">Local Marketing Support</h3>
+                <h2 className="font-bold text-slate-800 dark:text-white mb-1">Local Marketing Support</h2>
                 <p className="text-slate-500 dark:text-slate-400 text-sm">We heavily invest in local marketing to drive orders to your kitchen.</p>
               </div>
             </div>

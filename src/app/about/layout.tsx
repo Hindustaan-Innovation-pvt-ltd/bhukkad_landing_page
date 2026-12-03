@@ -1,40 +1,42 @@
-import type { Metadata } from "next";
+import { buildPageJsonLd, createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "About Us - Empowering Food Communities Across India",
-  description: "Learn about Bhukkadh by Hindustaan Innovations Pvt. Ltd. Connecting food lovers, local restaurants, and delivery fleets through cutting-edge technology.",
-  alternates: {
-    canonical: "https://bhukkadh.hindustaan.in/about",
-  },
-  openGraph: {
-    title: "About Us - Empowering Food Communities Across India | Bhukkadh",
-    description: "Learn about Bhukkadh by Hindustaan Innovations Pvt. Ltd. Connecting food lovers, local restaurants, and delivery fleets through cutting-edge technology.",
-    url: "https://bhukkadh.hindustaan.in/about",
-    siteName: "Bhukkadh",
-    images: [
-      {
-        url: "/images/bukkadh.png",
-        width: 800,
-        height: 600,
-        alt: "About Us - Empowering Food Communities Across India - Bhukkadh",
-      },
-    ],
-    locale: "en_IN",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "About Us - Empowering Food Communities Across India | Bhukkadh",
-    description: "Learn about Bhukkadh by Hindustaan Innovations Pvt. Ltd. Connecting food lovers, local restaurants, and delivery fleets through cutting-edge technology.",
-    images: ["/images/bukkadh.png"],
-  },
-  keywords: ["about Bhukkadh","Hindustaan Innovations","food delivery company","our mission"],
-};
+const title = "About Us - Empowering Food Communities Across India";
+const description =
+  "Learn about Bhukkadh by Hindustaan Innovations Pvt. Ltd. Connecting food lovers, local restaurants, and delivery fleets through cutting-edge technology.";
+
+export const metadata = createPageMetadata({
+  title,
+  description,
+  path: "/about",
+  ogImageAlt: `${title} - Bhukkadh`,
+  keywords: [
+    "about Bhukkadh",
+    "Hindustaan Innovations",
+    "food delivery company",
+    "our mission",
+  ],
+});
+
+const aboutJsonLd = buildPageJsonLd({
+  name: `${title} | Bhukkadh`,
+  description,
+  path: "/about",
+  breadcrumbLabel: "About Us",
+  pageType: "AboutPage",
+});
 
 export default function AboutLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  return <>{children}</>;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutJsonLd) }}
+      />
+      {children}
+    </>
+  );
 }

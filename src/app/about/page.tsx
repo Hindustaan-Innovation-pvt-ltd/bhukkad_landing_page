@@ -193,7 +193,7 @@ export default function AboutPage() {
                   <div className="w-12 h-12 rounded-xl bg-indigo-50 dark:bg-slate-700 flex items-center justify-center text-primary">
                     {ft.icon}
                   </div>
-                  <h4 className="font-bold text-slate-900 dark:text-white text-sm leading-tight pr-4">{ft.title}</h4>
+                  <h3 className="font-bold text-slate-900 dark:text-white text-sm leading-tight pr-4">{ft.title}</h3>
                 </div>
               ))}
             </div>

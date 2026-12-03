@@ -1,40 +1,36 @@
-import type { Metadata } from "next";
+import { buildPageJsonLd, createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy",
-  description: "Learn how Bhukkadh and Hindustaan Innovations Pvt. Ltd. protect, handle, and secure your personal data, transaction information, and location data.",
-  alternates: {
-    canonical: "https://bhukkadh.hindustaan.in/privacy",
-  },
-  openGraph: {
-    title: "Privacy Policy | Bhukkadh",
-    description: "Learn how Bhukkadh and Hindustaan Innovations Pvt. Ltd. protect, handle, and secure your personal data, transaction information, and location data.",
-    url: "https://bhukkadh.hindustaan.in/privacy",
-    siteName: "Bhukkadh",
-    images: [
-      {
-        url: "/images/bukkadh.png",
-        width: 800,
-        height: 600,
-        alt: "Privacy Policy - Bhukkadh",
-      },
-    ],
-    locale: "en_IN",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Privacy Policy | Bhukkadh",
-    description: "Learn how Bhukkadh and Hindustaan Innovations Pvt. Ltd. protect, handle, and secure your personal data, transaction information, and location data.",
-    images: ["/images/bukkadh.png"],
-  },
-  keywords: ["Bhukkadh privacy policy","data security","user privacy"],
-};
+const title = "Privacy Policy";
+const description =
+  "Learn how Bhukkadh and Hindustaan Innovations Pvt. Ltd. protect, handle, and secure your personal data, transaction information, and location data.";
+
+export const metadata = createPageMetadata({
+  title,
+  description,
+  path: "/privacy",
+  ogImageAlt: `${title} - Bhukkadh`,
+  keywords: ["Bhukkadh privacy policy", "data security", "user privacy"],
+});
+
+const privacyJsonLd = buildPageJsonLd({
+  name: `${title} | Bhukkadh`,
+  description,
+  path: "/privacy",
+  breadcrumbLabel: "Privacy Policy",
+});
 
 export default function PrivacyLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  return <>{children}</>;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(privacyJsonLd) }}
+      />
+      {children}
+    </>
+  );
 }

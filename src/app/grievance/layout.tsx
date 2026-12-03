@@ -1,40 +1,36 @@
-import type { Metadata } from "next";
+import { buildPageJsonLd, createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Grievance Redressal Mechanism",
-  description: "Official grievance redressal process and designated Grievance Officer contact details for Bhukkadh in compliance with applicable laws.",
-  alternates: {
-    canonical: "https://bhukkadh.hindustaan.in/grievance",
-  },
-  openGraph: {
-    title: "Grievance Redressal Mechanism | Bhukkadh",
-    description: "Official grievance redressal process and designated Grievance Officer contact details for Bhukkadh in compliance with applicable laws.",
-    url: "https://bhukkadh.hindustaan.in/grievance",
-    siteName: "Bhukkadh",
-    images: [
-      {
-        url: "/images/bukkadh.png",
-        width: 800,
-        height: 600,
-        alt: "Grievance Redressal Mechanism - Bhukkadh",
-      },
-    ],
-    locale: "en_IN",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Grievance Redressal Mechanism | Bhukkadh",
-    description: "Official grievance redressal process and designated Grievance Officer contact details for Bhukkadh in compliance with applicable laws.",
-    images: ["/images/bukkadh.png"],
-  },
-  keywords: ["Bhukkadh grievance","grievance officer","consumer rights"],
-};
+const title = "Grievance Redressal Mechanism";
+const description =
+  "Official grievance redressal process and designated Grievance Officer contact details for Bhukkadh in compliance with applicable laws.";
+
+export const metadata = createPageMetadata({
+  title,
+  description,
+  path: "/grievance",
+  ogImageAlt: `${title} - Bhukkadh`,
+  keywords: ["Bhukkadh grievance", "grievance officer", "consumer rights"],
+});
+
+const grievanceJsonLd = buildPageJsonLd({
+  name: `${title} | Bhukkadh`,
+  description,
+  path: "/grievance",
+  breadcrumbLabel: "Grievance Redressal",
+});
 
 export default function GrievanceLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  return <>{children}</>;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(grievanceJsonLd) }}
+      />
+      {children}
+    </>
+  );
 }

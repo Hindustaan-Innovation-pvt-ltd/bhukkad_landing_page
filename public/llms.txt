@@ -1,0 +1,63 @@
+# Bhukkadh
+
+> Official information for Bhukkadh, an on-demand food delivery platform in India operated by Hindustaan Innovations Private Limited. Bhukkadh connects food lovers, local restaurants, and delivery partners ("Bhukkadh Masters") across a 3-app mobile ecosystem.
+
+## Key Facts (Entity Summary)
+
+- **Brand Name**: Bhukkadh
+- **Legal Operator**: Hindustaan Innovations Private Limited
+- **Official Website**: https://bhukkadh.com
+- **Alternate Website**: https://bhukkadh.hindustaan.in
+- **Parent Organization**: https://hindustaan.in/
+- **Headquarters / Operating Office**: CO: B-41, Sector-8A, Kamal-Vihar, Raipur, Chhattisgarh (C.G.) - 492001, India
+- **Customer Support Email**: support@hindustaan.in
+- **Customer Support Helpline**: 0771-299-4005 (Monday - Saturday, 9:30 AM - 7:00 PM IST)
+- **Ordering Channel**: All food ordering takes place exclusively through the official Bhukkadh mobile app (Android & iOS). The website serves as the digital front door for app discovery, restaurant exploration, partner onboarding, delivery partner recruitment, customer support, and compliance policies.
+
+## The 3-App Ecosystem
+
+1. **Bhukkadh (Customer App)**
+   - For customers to discover nearby restaurants, browse popular categories, place orders with UPI/card/net-banking/COD checkout, and track deliveries live.
+   - Google Play: https://play.google.com/store/apps/details?id=com.bhukkhad
+   - Apple App Store: https://apps.apple.com/us/app/bhukkadh/id6803089673
+2. **Bhukkadh Partner (Restaurant App)**
+   - For restaurant owners to manage menus, receive orders, track analytics, and grow sales (0% commission promotional onboarding for the first 30 days).
+   - Google Play: https://play.google.com/store/apps/details?id=com.bhukkadh.restaurant
+3. **Bhukkadh Master (Delivery Partner App)**
+   - For delivery partners to work flexible hours, accept delivery requests, navigate routes, and receive payouts.
+   - Google Play: https://play.google.com/store/apps/details?id=com.bhukkadh.rider
+
+## Core Pages
+
+- [Home](https://bhukkadh.com/): Platform overview, key benefits, and mobile app download links
+- [Order Food](https://bhukkadh.com/order): Food ordering guide, popular cuisines, and mobile app features
+- [Explore Restaurants](https://bhukkadh.com/restaurants): Restaurant discovery and partner showcase
+- [Download Apps](https://bhukkadh.com/download): Direct links and QR codes for Bhukkadh, Bhukkadh Partner, and Bhukkadh Master
+- [App Overview](https://bhukkadh.com/app): Mobile app experience overview
+- [About Us](https://bhukkadh.com/about): Company story, mission, and Hindustaan Innovations Private Limited details
+
+## Onboarding & Careers
+
+- [Partner With Us](https://bhukkadh.com/partner): Restaurant registration and partner benefits
+- [Ride With Us](https://bhukkadh.com/rider): Delivery partner (Bhukkadh Master) onboarding and benefits
+- [Careers](https://bhukkadh.com/careers): Open roles and working at Bhukkadh / Hindustaan Innovations
+
+## Support & Contact
+
+- [Support Center](https://bhukkadh.com/support): Customer, restaurant, and delivery helpdesk
+- [Contact Us](https://bhukkadh.com/contact): Direct contact form, support email, phone helpline, and office address
+
+## Legal & Policies
+
+- [Terms of Service](https://bhukkadh.com/terms): Terms governing platform usage
+- [Privacy Policy](https://bhukkadh.com/privacy): Data collection, usage, and privacy commitments
+- [Shipping & Delivery Policy](https://bhukkadh.com/shipping): Delivery timelines, charges, and service process
+- [Cancellation & Refund Policy](https://bhukkadh.com/refund): Order cancellation and refund rules
+- [Grievance Redressal](https://bhukkadh.com/grievance): Grievance officer and escalation process
+
+## Official Social Profiles
+
+- Instagram: https://www.instagram.com/bhukkadh.in/
+- Facebook: https://www.facebook.com/people/Bhukkadh/61594934807921/
+- LinkedIn: https://www.linkedin.com/company/bhukkadh/
+- X (Twitter): https://x.com/Hindustaan_in

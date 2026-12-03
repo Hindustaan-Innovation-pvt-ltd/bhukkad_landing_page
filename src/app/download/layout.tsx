@@ -1,45 +1,36 @@
-import type { Metadata } from "next";
+import { buildPageJsonLd, createPageMetadata, SITE_URL } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Download Bhukkadh Apps - Customer, Partner & Master",
-  description: "Download official Bhukkadh apps for Android and iOS. Dedicated mobile applications built for food lovers, restaurant owners, and delivery fleet.",
-  alternates: {
-    canonical: "https://bhukkadh.hindustaan.in/download",
-  },
-  openGraph: {
-    title: "Download Bhukkadh Apps - Customer, Partner & Master | Bhukkadh",
-    description: "Download official Bhukkadh apps for Android and iOS. Dedicated mobile applications built for food lovers, restaurant owners, and delivery fleet.",
-    url: "https://bhukkadh.hindustaan.in/download",
-    siteName: "Bhukkadh",
-    images: [
-      {
-        url: "/images/bukkadh.png",
-        width: 800,
-        height: 600,
-        alt: "Download Bhukkadh Apps - Customer, Partner & Master - Bhukkadh",
-      },
-    ],
-    locale: "en_IN",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Download Bhukkadh Apps - Customer, Partner & Master | Bhukkadh",
-    description: "Download official Bhukkadh apps for Android and iOS. Dedicated mobile applications built for food lovers, restaurant owners, and delivery fleet.",
-    images: ["/images/bukkadh.png"],
-  },
-  keywords: ["download Bhukkadh app","food delivery app apk","Bhukkadh partner app","Bhukkadh master app"],
-};
+const title = "Download Bhukkadh Apps - Customer, Partner & Master";
+const description =
+  "Download official Bhukkadh apps for Android and iOS. Dedicated mobile applications built for food lovers, restaurant owners, and delivery fleet.";
 
-const appsJsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
+export const metadata = createPageMetadata({
+  title,
+  description,
+  path: "/download",
+  ogImageAlt: `${title} - Bhukkadh`,
+  keywords: [
+    "download Bhukkadh app",
+    "food delivery app apk",
+    "Bhukkadh partner app",
+    "Bhukkadh master app",
+  ],
+});
+
+const appsJsonLd = buildPageJsonLd({
+  name: `${title} | Bhukkadh`,
+  description,
+  path: "/download",
+  breadcrumbLabel: "Download Apps",
+  extraNodes: [
     {
       "@type": "MobileApplication",
       name: "Bhukkadh Food Delivery",
       operatingSystem: "Android, iOS",
       applicationCategory: "FoodAndDrinkApplication",
       installUrl: "https://play.google.com/store/apps/details?id=com.bhukkhad",
+      downloadUrl: "https://apps.apple.com/us/app/bhukkadh/id6803089673",
+      publisher: { "@id": `${SITE_URL}/#organization` },
       offers: {
         "@type": "Offer",
         price: "0",
@@ -52,6 +43,7 @@ const appsJsonLd = {
       operatingSystem: "Android",
       applicationCategory: "BusinessApplication",
       installUrl: "https://play.google.com/store/apps/details?id=com.bhukkadh.restaurant",
+      publisher: { "@id": `${SITE_URL}/#organization` },
       offers: {
         "@type": "Offer",
         price: "0",
@@ -64,6 +56,7 @@ const appsJsonLd = {
       operatingSystem: "Android",
       applicationCategory: "NavigationApplication",
       installUrl: "https://play.google.com/store/apps/details?id=com.bhukkadh.rider",
+      publisher: { "@id": `${SITE_URL}/#organization` },
       offers: {
         "@type": "Offer",
         price: "0",
@@ -71,7 +64,7 @@ const appsJsonLd = {
       },
     },
   ],
-};
+});
 
 export default function DownloadLayout({
   children,

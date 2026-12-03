@@ -17,7 +17,7 @@ const poppins = Poppins({
   subsets: ["latin"],
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://bhukkadh.hindustaan.in";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://bhukkadh.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -96,19 +96,53 @@ const jsonLd = {
       "@type": "Organization",
       "@id": `${siteUrl}/#organization`,
       name: "Bhukkadh",
-      legalName: "Hindustaan Innovations Pvt. Ltd.",
+      alternateName: "Bhukkadh Food Delivery",
+      legalName: "Hindustaan Innovations Private Limited",
       url: siteUrl,
-      logo: `${siteUrl}/images/bhukkadh.png`,
+      logo: {
+        "@type": "ImageObject",
+        url: `${siteUrl}/images/bhukkadh.png`,
+        width: 1000,
+        height: 1000,
+      },
       description:
-        "Bhukkadh is an on-demand food delivery platform connecting food lovers, restaurants, and delivery masters across India.",
+        "Bhukkadh is an on-demand food delivery platform operated by Hindustaan Innovations Private Limited, connecting food lovers, restaurants, and delivery masters across India.",
+      email: "support@hindustaan.in",
+      telephone: "+91-771-299-4005",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "B-41, Sector-8A, Kamal-Vihar",
+        addressLocality: "Raipur",
+        addressRegion: "Chhattisgarh",
+        postalCode: "492001",
+        addressCountry: "IN",
+      },
+      areaServed: {
+        "@type": "Country",
+        name: "India",
+      },
+      parentOrganization: {
+        "@type": "Organization",
+        name: "Hindustaan Innovations Private Limited",
+        url: "https://hindustaan.in/",
+      },
+      knowsAbout: [
+        "Online Food Delivery",
+        "Restaurant Discovery",
+        "Live Order Tracking",
+        "Restaurant Partner Onboarding",
+        "Delivery Partner Fleet",
+      ],
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "customer support",
+        telephone: "+91-771-299-4005",
         email: "support@hindustaan.in",
         areaServed: "IN",
         availableLanguage: ["English", "Hindi"],
       },
       sameAs: [
+        "https://bhukkadh.hindustaan.in",
         "https://www.instagram.com/bhukkadh.in/",
         "https://www.facebook.com/people/Bhukkadh/61594934807921/",
         "https://x.com/Hindustaan_in",
@@ -120,8 +154,25 @@ const jsonLd = {
       "@id": `${siteUrl}/#website`,
       url: siteUrl,
       name: "Bhukkadh",
+      description:
+        "Official digital front door for Bhukkadh food delivery, restaurant onboarding, and delivery partner recruitment.",
       publisher: { "@id": `${siteUrl}/#organization` },
       inLanguage: "en-IN",
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": `${siteUrl}/#app`,
+      name: "Bhukkadh Food Delivery",
+      operatingSystem: "Android, iOS",
+      applicationCategory: "FoodAndDrinkApplication",
+      installUrl: "https://play.google.com/store/apps/details?id=com.bhukkhad",
+      downloadUrl: "https://apps.apple.com/us/app/bhukkadh/id6803089673",
+      publisher: { "@id": `${siteUrl}/#organization` },
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "INR",
+      },
     },
   ],
 };

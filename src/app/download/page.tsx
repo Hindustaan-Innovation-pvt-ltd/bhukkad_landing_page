@@ -50,7 +50,7 @@ export default function DownloadPage() {
                   </div>
                   <div className="mt-6">
                     <span className="text-xs font-bold uppercase tracking-wider text-primary">For Food Lovers</span>
-                    <h3 className="text-slate-900 dark:text-white text-2xl font-bold mt-1">Bhukkadh App</h3>
+                    <h2 className="text-slate-900 dark:text-white text-2xl font-bold mt-1">Bhukkadh App</h2>
                     <p className="text-slate-500 dark:text-slate-400 text-sm mt-2 leading-relaxed">Order food from your favorite restaurants delivered fast</p>
                   </div>
                 </div>
@@ -74,7 +74,7 @@ export default function DownloadPage() {
                   </div>
                   <div className="mt-6">
                     <span className="text-xs font-bold uppercase tracking-wider text-orange-500">For Restaurants</span>
-                    <h3 className="text-slate-900 dark:text-white text-2xl font-bold mt-1">Bhukkadh Partner</h3>
+                    <h2 className="text-slate-900 dark:text-white text-2xl font-bold mt-1">Bhukkadh Partner</h2>
                     <p className="text-slate-500 dark:text-slate-400 text-sm mt-2 leading-relaxed">Manage orders, update menus, and grow your restaurant business</p>
                   </div>
                 </div>
@@ -98,7 +98,7 @@ export default function DownloadPage() {
                   </div>
                   <div className="mt-6">
                     <span className="text-xs font-bold uppercase tracking-wider text-blue-500">For Delivery Fleet</span>
-                    <h3 className="text-slate-900 dark:text-white text-2xl font-bold mt-1">Bhukkadh Master</h3>
+                    <h2 className="text-slate-900 dark:text-white text-2xl font-bold mt-1">Bhukkadh Master</h2>
                     <p className="text-slate-500 dark:text-slate-400 text-sm mt-2 leading-relaxed">Accept orders, navigate seamlessly, and earn on your schedule</p>
                   </div>
                 </div>

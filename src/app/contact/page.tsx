@@ -67,7 +67,7 @@ export default function ContactUsPage() {
                 </div>
                 <span className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Legal Company Entity</span>
               </div>
-              <h3 className="font-bold text-slate-900 dark:text-white text-lg">Hindustaan Innovations Pvt. Ltd.</h3>
+              <h2 className="font-bold text-slate-900 dark:text-white text-lg">Hindustaan Innovations Pvt. Ltd.</h2>
               <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 font-medium">Brand: Bhukkadh Food Delivery</p>
             </div>
 
@@ -77,7 +77,7 @@ export default function ContactUsPage() {
                   <Mail size={24} strokeWidth={2.5} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-800 dark:text-white text-lg">Customer Support Email</h3>
+                  <h2 className="font-bold text-slate-800 dark:text-white text-lg">Customer Support Email</h2>
                   <p className="text-slate-500 dark:text-slate-400 font-medium text-sm mb-1">Guaranteed response within 2-4 hours.</p>
                   <a href="mailto:support@hindustaan.in" className="font-bold text-primary hover:underline">
                     support@hindustaan.in
@@ -90,7 +90,7 @@ export default function ContactUsPage() {
                   <Phone size={24} strokeWidth={2.5} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-800 dark:text-white text-lg">Customer Support Helpline</h3>
+                  <h2 className="font-bold text-slate-800 dark:text-white text-lg">Customer Support Helpline</h2>
                   <p className="text-slate-500 dark:text-slate-400 font-medium text-sm mb-1">Available during operational business hours.</p>
                   <a href="tel:0771-299-4005" className="font-bold text-primary hover:underline">
                     0771- 299 - 4005
@@ -103,7 +103,7 @@ export default function ContactUsPage() {
                   <Clock size={24} strokeWidth={2.5} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-800 dark:text-white text-lg">Operating Hours</h3>
+                  <h2 className="font-bold text-slate-800 dark:text-white text-lg">Operating Hours</h2>
                   <p className="text-slate-500 dark:text-slate-400 font-medium text-sm">Customer Helpdesk:</p>
                   <p className="font-bold text-slate-700 dark:text-slate-200 text-sm mt-1">Monday - Saturday: 9:30 AM - 7:00 PM IST</p>
                 </div>
@@ -114,7 +114,7 @@ export default function ContactUsPage() {
                   <MapPin size={24} strokeWidth={2.5} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-800 dark:text-white text-lg">Registered & Operating Office</h3>
+                  <h2 className="font-bold text-slate-800 dark:text-white text-lg">Registered & Operating Office</h2>
                   <p className="text-slate-500 dark:text-slate-400 font-medium text-sm leading-relaxed max-w-85">
                     CO: B-41, Sector-8A, Kamal-Vihar,<br />
                     Raipur, Chhattisgarh (C.G.) - 492001, India

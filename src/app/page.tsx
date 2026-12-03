@@ -70,7 +70,7 @@ export default function LandingPage() {
                 <ShoppingBag size={20} strokeWidth={2.5} />
               </div>
               <div className="flex flex-col items-start">
-                <h4 className="font-bold text-slate-900 dark:text-white text-[14px] md:text-[15px] lg:text-[16px] mb-0.5 md:mb-1">Wide Choices</h4>
+                <p className="font-bold text-slate-900 dark:text-white text-[14px] md:text-[15px] lg:text-[16px] mb-0.5 md:mb-1">Wide Choices</p>
                 <p className="text-slate-500 dark:text-slate-400 text-[12px] md:text-[13px] leading-snug font-medium">From local eats to<br className="hidden md:block lg:hidden xl:block" /> top restaurants</p>
               </div>
             </motion.div>
@@ -84,7 +84,7 @@ export default function LandingPage() {
                 <Zap size={20} strokeWidth={2.5} className="lg:fill-white" />
               </div>
               <div className="flex flex-col items-start">
-                <h4 className="font-bold text-slate-900 dark:text-white text-[14px] md:text-[15px] lg:text-[16px] mb-0.5 md:mb-1">Super Fast</h4>
+                <p className="font-bold text-slate-900 dark:text-white text-[14px] md:text-[15px] lg:text-[16px] mb-0.5 md:mb-1">Super Fast</p>
                 <p className="text-slate-500 dark:text-slate-400 text-[12px] md:text-[13px] leading-snug font-medium">Quick delivery,<br className="hidden md:block lg:hidden xl:block" /> always on time</p>
               </div>
             </motion.div>
@@ -98,7 +98,7 @@ export default function LandingPage() {
                 <ShieldCheck size={20} strokeWidth={2.5} />
               </div>
               <div className="flex flex-col items-start">
-                <h4 className="font-bold text-slate-900 dark:text-white text-[14px] md:text-[15px] lg:text-[16px] mb-0.5 md:mb-1">Safe & Secure</h4>
+                <p className="font-bold text-slate-900 dark:text-white text-[14px] md:text-[15px] lg:text-[16px] mb-0.5 md:mb-1">Safe & Secure</p>
                 <p className="text-slate-500 dark:text-slate-400 text-[12px] md:text-[13px] leading-snug font-medium">Your safety and<br className="hidden md:block lg:hidden xl:block" /> trust come first</p>
               </div>
             </motion.div>
@@ -245,7 +245,7 @@ export default function LandingPage() {
             <Info size={24} strokeWidth={2.5} />
           </div>
           <div>
-            <h3 className="font-poppins font-bold text-[18px] md:text-xl text-slate-800 dark:text-white mb-2">Ordering Happens in the Mobile App</h3>
+            <h2 className="font-poppins font-bold text-[18px] md:text-xl text-slate-800 dark:text-white mb-2">Ordering Happens in the Mobile App</h2>
             <p className="text-slate-500 dark:text-slate-300 font-medium leading-relaxed text-[14px] md:text-[15px] lg:text-[16px] text-left">
               Bhukkadh's website is designed to introduce our platform, build trust, and help customers, restaurants, and delivery partners connect with us. All food ordering takes place exclusively through the Bhukkadh mobile application.
             </p>
@@ -586,6 +586,8 @@ export default function LandingPage() {
                 <img
                   src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
                   alt="Download on the App Store"
+                  width={132}
+                  height={44}
                   className="h-10 sm:h-11 w-auto"
                 />
               </a>
@@ -599,6 +601,8 @@ export default function LandingPage() {
                 <img
                   src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
                   alt="Get it on Google Play"
+                  width={148}
+                  height={44}
                   className="h-10 sm:h-11 w-auto"
                 />
               </a>

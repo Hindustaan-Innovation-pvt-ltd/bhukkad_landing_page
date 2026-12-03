@@ -1,40 +1,36 @@
-import type { Metadata } from "next";
+import { buildPageJsonLd, createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Cancellation & Refund Policy",
-  description: "Review Bhukkadh's clear and transparent policies on order cancellations, payment refunds, processing timelines, and customer compensation.",
-  alternates: {
-    canonical: "https://bhukkadh.hindustaan.in/refund",
-  },
-  openGraph: {
-    title: "Cancellation & Refund Policy | Bhukkadh",
-    description: "Review Bhukkadh's clear and transparent policies on order cancellations, payment refunds, processing timelines, and customer compensation.",
-    url: "https://bhukkadh.hindustaan.in/refund",
-    siteName: "Bhukkadh",
-    images: [
-      {
-        url: "/images/bukkadh.png",
-        width: 800,
-        height: 600,
-        alt: "Cancellation & Refund Policy - Bhukkadh",
-      },
-    ],
-    locale: "en_IN",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Cancellation & Refund Policy | Bhukkadh",
-    description: "Review Bhukkadh's clear and transparent policies on order cancellations, payment refunds, processing timelines, and customer compensation.",
-    images: ["/images/bukkadh.png"],
-  },
-  keywords: ["Bhukkadh refund policy","cancellation policy","refund timeline"],
-};
+const title = "Cancellation & Refund Policy";
+const description =
+  "Review Bhukkadh's clear and transparent policies on order cancellations, payment refunds, processing timelines, and customer compensation.";
+
+export const metadata = createPageMetadata({
+  title,
+  description,
+  path: "/refund",
+  ogImageAlt: `${title} - Bhukkadh`,
+  keywords: ["Bhukkadh refund policy", "cancellation policy", "refund timeline"],
+});
+
+const refundJsonLd = buildPageJsonLd({
+  name: `${title} | Bhukkadh`,
+  description,
+  path: "/refund",
+  breadcrumbLabel: "Cancellation & Refund",
+});
 
 export default function RefundLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  return <>{children}</>;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(refundJsonLd) }}
+      />
+      {children}
+    </>
+  );
 }

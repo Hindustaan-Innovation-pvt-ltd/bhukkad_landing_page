@@ -308,7 +308,7 @@ export default function OrderPage() {
               <p className="text-slate-600 dark:text-slate-300 font-medium leading-relaxed mb-8 flex-1 text-base">"{test.text}"</p>
               <div className="flex items-center gap-4 mt-auto border-t border-slate-50 dark:border-slate-700/50 pt-6">
                 <div>
-                  <h4 className="font-bold text-slate-900 dark:text-white text-base">{test.name}</h4>
+                  <h3 className="font-bold text-slate-900 dark:text-white text-base">{test.name}</h3>
                   <p className="text-xs text-slate-500 dark:text-slate-400 font-medium">{test.loc}</p>
                 </div>
               </div>

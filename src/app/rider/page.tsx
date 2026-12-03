@@ -74,7 +74,7 @@ export default function RiderPage() {
                     {item.icon}
                   </div>
                   <div>
-                    <h3 className="font-black text-slate-900 dark:text-white text-[15px]">{item.title}</h3>
+                    <h2 className="font-black text-slate-900 dark:text-white text-[15px]">{item.title}</h2>
                     <p className="text-slate-500 dark:text-slate-400 text-[13px] font-medium leading-relaxed">{item.desc}</p>
                   </div>
                 </div>

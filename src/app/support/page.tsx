@@ -151,7 +151,7 @@ export default function SupportPage() {
                   <Mail size={24} strokeWidth={2.5} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-800 dark:text-white text-lg">Email Support</h3>
+                  <h2 className="font-bold text-slate-800 dark:text-white text-lg">Email Support</h2>
                   <p className="text-slate-500 dark:text-slate-400 font-medium text-sm mb-1">We aim to reply within 2 hours.</p>
                   <a href="mailto:support@hindustaan.in" className="font-bold text-primary hover:underline">support@hindustaan.in</a>
                 </div>
@@ -161,7 +161,7 @@ export default function SupportPage() {
                   <Phone size={24} strokeWidth={2.5} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-800 dark:text-white text-lg">Phone Support</h3>
+                  <h2 className="font-bold text-slate-800 dark:text-white text-lg">Phone Support</h2>
                   <p className="text-slate-500 dark:text-slate-400 font-medium text-sm mb-1">Available for urgent order issues.</p>
                   <a href="tel:0771-299-4005" className="font-bold text-primary hover:underline">0771- 299 - 4005</a>
                 </div>
@@ -171,7 +171,7 @@ export default function SupportPage() {
                   <Clock size={24} strokeWidth={2.5} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-800 dark:text-white text-lg">Working Hours</h3>
+                  <h2 className="font-bold text-slate-800 dark:text-white text-lg">Working Hours</h2>
                   <p className="text-slate-500 dark:text-slate-400 font-medium text-sm">Our support team is available:</p>
                   <p className="font-bold text-slate-700 dark:text-slate-200 text-sm mt-1">Mon - Sat: 9:30 AM - 7:00 PM</p>
                 </div>
@@ -181,7 +181,7 @@ export default function SupportPage() {
                   <MapPin size={24} strokeWidth={2.5} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-800 dark:text-white text-lg">Office HQ</h3>
+                  <h2 className="font-bold text-slate-800 dark:text-white text-lg">Office HQ</h2>
                   <p className="text-slate-500 dark:text-slate-400 font-medium text-sm leading-relaxed max-w-[300px]">
                     CO: B-41, Sector-8A, Kamal-Vihar,<br />
                     Raipur (C.G.) - 492001
