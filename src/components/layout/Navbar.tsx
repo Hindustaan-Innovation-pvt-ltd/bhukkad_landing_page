@@ -55,12 +55,24 @@ export default function Navbar() {
 
           {/* Logo */}
           <Link href="/" className="flex items-center cursor-pointer group relative z-10" suppressHydrationWarning>
+            {/* Light Mode Logo */}
             <Image
-              src="/images/bhukkadh.png"
+              src="/images/bhukkadh_background_removed.png"
               alt="Bhukkadh Logo"
-              width={56}
-              height={56}
-              className="h-11 md:h-12 w-11 md:w-12 rounded-xl object-cover shadow-sm group-hover:scale-[1.03] transition-transform duration-300"
+              width={210}
+              height={140}
+              className="h-16 md:h-20 w-auto object-contain group-hover:scale-[1.03] transition-transform duration-300 dark:hidden"
+              style={{ width: "auto" }}
+              priority
+            />
+            {/* Dark Mode Logo */}
+            <Image
+              src="/images/Bhukkadh Foodie Mascot Sticker.png"
+              alt="Bhukkadh Logo"
+              width={210}
+              height={140}
+              className="h-16 md:h-20 w-auto object-contain group-hover:scale-[1.03] transition-transform duration-300 hidden dark:block"
+              style={{ width: "auto" }}
               priority
             />
           </Link>

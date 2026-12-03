@@ -82,10 +82,10 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/images/bhukkadh.png" },
+      { url: "/images/bhukkadh_background_removed.png" },
       { url: "/favicon.ico" },
     ],
-    apple: "/images/bhukkadh.png",
+    apple: "/images/bhukkadh_background_removed.png",
   },
 };
 
@@ -109,10 +109,10 @@ const jsonLd = {
         availableLanguage: ["English", "Hindi"],
       },
       sameAs: [
-        "https://www.instagram.com/hindustaan_in",
-        "https://www.facebook.com/profile.php?id=61590521631778",
+        "https://www.instagram.com/bhukkadh.in/",
+        "https://www.facebook.com/people/Bhukkadh/61594934807921/",
         "https://x.com/Hindustaan_in",
-        "https://www.linkedin.com/company/hindustaaninnovations",
+        "https://www.linkedin.com/company/bhukkadh/",
       ],
     },
     {

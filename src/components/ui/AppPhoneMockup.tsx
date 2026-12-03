@@ -96,20 +96,22 @@ export default function AppPhoneMockup({ className = "" }: AppPhoneMockupProps) 
               <div className="flex items-center">
                 {/* Light Mode Logo */}
                 <Image
-                  src="/images/bukkadh.png"
+                  src="/images/bhukkadh_background_removed.png"
                   alt="Bhukkadh"
-                  width={90}
-                  height={32}
-                  className="h-5 sm:h-6 w-auto object-contain dark:hidden"
+                  width={120}
+                  height={80}
+                  className="h-8 sm:h-9 w-auto object-contain dark:hidden"
+                  style={{ width: "auto" }}
                   priority
                 />
                 {/* Night Mode Logo */}
                 <Image
-                  src="/images/white logo.png"
+                  src="/images/Bhukkadh Foodie Mascot Sticker.png"
                   alt="Bhukkadh"
-                  width={90}
-                  height={32}
-                  className="h-5 sm:h-6 w-auto object-contain hidden dark:block"
+                  width={120}
+                  height={80}
+                  className="h-8 sm:h-9 w-auto object-contain hidden dark:block"
+                  style={{ width: "auto" }}
                   priority
                 />
               </div>
