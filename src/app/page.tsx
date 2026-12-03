@@ -396,7 +396,7 @@ export default function LandingPage() {
           >
             {/* Content Container */}
             <div className="relative z-10 w-full flex flex-col h-full">
-              <div className="flex items-center gap-2.5 mb-4">
+              <div className="flex items-center gap-2.5 mb-3 min-h-[48px]">
                 <Image
                   src="/images/Bhukkadh Foodie Mascot Sticker.png"
                   alt="Bhukkadh"
@@ -458,7 +458,7 @@ export default function LandingPage() {
               </div>
 
               <h3 className="font-poppins text-[32px] font-black text-slate-900 dark:text-white mb-3 tracking-tight leading-[1.1] max-w-[200px]">
-                Grow with<br />Bhukkadh.
+                Grow with<br />Bhukkadh Partner.
               </h3>
 
               <p className="font-medium text-[14px] text-slate-500 dark:text-slate-400 leading-relaxed max-w-[220px] lg:max-w-[180px] xl:max-w-[220px] text-left">
@@ -505,8 +505,10 @@ export default function LandingPage() {
                 <span className="text-primary font-semibold text-[13px]">For Masters</span>
               </div>
 
-              <h3 className="font-poppins text-[32px] font-black text-slate-900 dark:text-white mb-3 tracking-tight leading-[1.1] max-w-[200px]">
-                Ride.<br />Deliver.<br />Earn.
+              <h3 className="font-poppins text-[24px] lg:text-[26px] xl:text-[30px] font-black text-slate-900 dark:text-white mb-3 tracking-tight leading-[1.15] relative z-20">
+                Ride, Deliver,<br />
+                Earn with<br />
+                Bhukkadh Master.
               </h3>
 
               <p className="font-medium text-[14px] text-slate-500 dark:text-slate-400 leading-relaxed max-w-[190px] lg:max-w-[150px] xl:max-w-[180px] text-left relative z-20">
