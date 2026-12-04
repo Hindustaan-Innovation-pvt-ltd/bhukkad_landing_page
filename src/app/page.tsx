@@ -662,7 +662,7 @@ export default function LandingPage() {
 
           {/* Right: App Mockup */}
           <div className="relative z-10 flex justify-center lg:justify-end flex-1">
-            <div className="w-full max-w-[230px] sm:max-w-[245px] lg:max-w-[260px]">
+            <div className="w-full max-w-[235px] sm:max-w-[248px] lg:max-w-[260px]">
               <AppPhoneMockup />
             </div>
           </div>

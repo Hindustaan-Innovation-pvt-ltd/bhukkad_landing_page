@@ -58,7 +58,7 @@ export default function DownloadAppPage() {
         {/* Right side illustration/image */}
         <div className="flex-1 relative w-full flex justify-center items-center py-6">
           <div className="absolute inset-0 bg-primary/10 rounded-full blur-[100px] pointer-events-none"></div>
-          <div className="w-full max-w-[230px] sm:max-w-[245px] lg:max-w-[260px] relative z-10">
+          <div className="w-full max-w-[235px] sm:max-w-[248px] lg:max-w-[260px] relative z-10">
             <AppPhoneMockup />
           </div>
         </div>
