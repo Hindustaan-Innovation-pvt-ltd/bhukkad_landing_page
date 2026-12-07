@@ -178,12 +178,12 @@ export default function PolicyLayout({
                   {badgeIcon}
                   <span>{badge}</span>
                 </div>
-                <h3 className="font-poppins font-bold text-slate-900 dark:text-white text-base flex items-center justify-between">
+                <p className="font-poppins font-bold text-slate-900 dark:text-white text-base flex items-center justify-between">
                   <span>Table of Contents</span>
                   <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-700 text-slate-500 dark:text-slate-400">
                     {headings.length}
                   </span>
-                </h3>
+                </p>
               </div>
 
               {/* Scrollable Headings List */}

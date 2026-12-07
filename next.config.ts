@@ -25,6 +25,12 @@ const nextConfig: NextConfig = {
         destination: "/contact",
         permanent: true,
       },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.bhukkadh.com" }],
+        destination: "https://bhukkadh.com/:path*",
+        permanent: true,
+      },
     ];
   },
 };
